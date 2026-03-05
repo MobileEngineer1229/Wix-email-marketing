@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3MC — Email Template Review — Version 2</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #eef0f3;
+      color: #1a1a1a;
+    }
+
+    /* ── Page Header ── */
+    .page-header {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 28px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .page-header h1 { font-size: 18px; letter-spacing: 0.4px; }
+    .page-header p  { color: #6b9fca; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; margin-top: 4px; }
+    .version-badge {
+      background: #0066cc;
+      color: #fff;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 5px 12px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ── Index Nav ── */
+    .index-bar {
+      background: #1c2d3e;
+      padding: 14px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .index-bar a {
+      color: #a8c4df;
+      text-decoration: none;
+      font-size: 12px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 3px;
+      padding: 4px 10px;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .index-bar a:hover { background: rgba(255,255,255,0.18); color: #fff; }
+
+    /* ── Email Section ── */
+    .email-section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+
+    /* Label card */
+    .email-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      background: #fff;
+      border-radius: 6px 6px 0 0;
+      border-left: 5px solid #0066cc;
+      padding: 22px 28px;
+    }
+    .email-num {
+      background: #0066cc;
+      color: #fff;
+      font-size: 13px;
+      font-weight: bold;
+      border-radius: 4px;
+      padding: 4px 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      letter-spacing: 0.5px;
+    }
+    .email-label-text h2 {
+      font-size: 16px;
+      color: #0d1b2a;
+      line-height: 1.4;
+    }
+    .email-label-text .theme-tag {
+      display: inline-block;
+      margin-top: 4px;
+      margin-bottom: 6px;
+      background: #e8f0fb;
+      color: #0055aa;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 3px;
+    }
+    .email-label-text .desc {
+      margin-top: 5px;
+      font-size: 13px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* Divider between label and preview */
+    .preview-divider {
+      background: #e8ecef;
+      height: 1px;
+    }
+
+    /* iframe wrapper */
+    .email-frame-wrap {
+      background: #fff;
+      border-radius: 0 0 6px 6px;
+      overflow: hidden;
+    }
+    .email-frame-wrap iframe {
+      width: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div>
+      <h1>3 Minute Claim — Email Template Review</h1>
+      <p>16 Templates &nbsp;|&nbsp; Version 2 &nbsp;|&nbsp; Psychological Escalation Sequence &nbsp;|&nbsp; OCC Software</p>
+    </div>
+    <span class="version-badge">VERSION 2</span>
+  </header>
+
+  <!-- Quick Navigation Index -->
+  <nav class="index-bar">
+    <a href="#email-01">01 — Trust</a>
+    <a href="#email-02">02 — Anger at % Fees</a>
+    <a href="#email-03">03 — Industry Flaw</a>
+    <a href="#email-04">04 — Multiple Claims</a>
+    <a href="#email-05">05 — Speed</a>
+    <a href="#email-06">06 — ESP Curiosity</a>
+    <a href="#email-07">07 — EPR Reveal</a>
+    <a href="#email-08">08 — PCP Authority</a>
+    <a href="#email-09">09 — FCA Urgency</a>
+    <a href="#email-10">10 — Queue Position</a>
+    <a href="#email-11">11 — Old Agreements</a>
+    <a href="#email-12">12 — 47 Products</a>
+    <a href="#email-13">13 — FOS Power</a>
+    <a href="#email-14">14 — Claim Connect</a>
+    <a href="#email-15">15 — £17 Billion</a>
+    <a href="#email-16">16 — Hard Close</a>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 01                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-01">
+    <div class="email-label">
+      <span class="email-num">EMAIL 01</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Trust</span>
+        <h2>Ask yourself why the signature comes first.</h2>
+        <p class="desc">Psychological hook — opens with the industry's biggest tell: every claims company asks for your signature before showing you a single figure. 3MC inverts the model. Check first, decide after, no obligation. Sets the tone for the entire sequence.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-01" scrolling="no" title="Email 01 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 02                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-02">
+    <div class="email-label">
+      <span class="email-num">EMAIL 02</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Anger at % Fees</span>
+        <h2>That is £900. Gone. Not to you. To them.</h2>
+        <p class="desc">Financial outrage — on a £2,500 claim, a 36% fee costs the consumer £900. Side-by-side visual comparison: £1,600 with a claims company vs £2,489 with 3MC. Positions the £10.99 flat fee as the obvious alternative. Designed to trigger real anger, not abstract awareness.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-02" scrolling="no" title="Email 02 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 03                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-03">
+    <div class="email-label">
+      <span class="email-num">EMAIL 03</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Industry Flaw Exposure</span>
+        <h2>The whole industry runs on one thing. Your ignorance.</h2>
+        <p class="desc">Industry indictment — exposes the deliberate sequence: sign first, get information later. Frames the withholding of claim value as a calculated business model, not an oversight. The most confrontational email in the sequence. Designed to shift the consumer from passive to indignant.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-03" scrolling="no" title="Email 03 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 04                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-04">
+    <div class="email-label">
+      <span class="email-num">EMAIL 04</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Discovery — Multiple Claims</span>
+        <h2>You came here thinking you had one claim. Then they see the others.</h2>
+        <p class="desc">Surprise and scale — most people arrive focused on one product (PCP, a credit card). This email reveals that mis-selling happened repeatedly across a lifetime of financial products. The mortgage from 2011. The store card from 2008. 3MC checks all 47 categories simultaneously, before payment.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-04" scrolling="no" title="Email 04 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 05                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-05">
+    <div class="email-label">
+      <span class="email-num">EMAIL 05</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Speed and Friction Removal</span>
+        <h2>No call. No rep. No waiting. No contract.</h2>
+        <p class="desc">Process contrast — walks the reader through the standard claims industry sequence (ad, details, call, signature, wait, weeks, locked in) then presents the 3MC alternative: 3 minutes, real-time validation, see your results. No human gate. No commitment until the consumer chooses. Eliminates every known friction point.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-05" scrolling="no" title="Email 05 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 06                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-06">
+    <div class="email-label">
+      <span class="email-num">EMAIL 06</span>
+      <div class="email-label-text">
+        <span class="theme-tag">ESP Curiosity</span>
+        <h2>Your Estimated Success Percentage is waiting.</h2>
+        <p class="desc">Curiosity hook — introduces the ESP (Estimated Success Percentage) as a proprietary 3MC feature no claims company will show before signing. Explains it is calculated in real time from product history, complaint grounds, and regulatory precedent. The callout box: "Most people who see it are surprised by how high it is." Designed to make checking irresistible.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-06" scrolling="no" title="Email 06 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 07                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-07">
+    <div class="email-label">
+      <span class="email-num">EMAIL 07</span>
+      <div class="email-label-text">
+        <span class="theme-tag">EPR Value Reveal</span>
+        <h2>Before you pay anything. You see a number. That number is yours.</h2>
+        <p class="desc">Value reveal — introduces the EPR (Estimated Payout Range) as an AI-generated figure shown before payment or commitment. Explicitly not a guarantee, but the most accurate pre-submission estimate available. Reinforces that seeing this number is the decision point: most people proceed, some do not, both are valid — both are informed. Information before obligation.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-07" scrolling="no" title="Email 07 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 08                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-08">
+    <div class="email-label">
+      <span class="email-num">EMAIL 08</span>
+      <div class="email-label-text">
+        <span class="theme-tag">PCP Authority</span>
+        <h2>The Supreme Court has already ruled. Not technically questionable. Unlawful.</h2>
+        <p class="desc">Legal authority — 1 August 2025 UK Supreme Court ruling on hidden car finance broker commissions. Uses the strongest language in the sequence: not "questionable", not "open to interpretation" — unlawful. Data callout box: £8.2bn FCA redress, ~£700 average, pause lifts 31 May 2026. The law is already settled.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-08" scrolling="no" title="Email 08 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 09                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-09">
+    <div class="email-label">
+      <span class="email-num">EMAIL 09</span>
+      <div class="email-label-text">
+        <span class="theme-tag">FCA 2026 Urgency</span>
+        <h2>31 May 2026. Compensation is processed in order of submission. Not by claim size.</h2>
+        <p class="desc">Deadline urgency — FCA's fixed date is non-negotiable. Compensation is distributed by submission order, not merit or amount. Consumer who submits today is ahead of one who submits next year. That gap does not close. £17bn across all claim categories. 3MC lets you submit same day. Position in the queue depends entirely on when you act.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-09" scrolling="no" title="Email 09 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 10                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-10">
+    <div class="email-label">
+      <span class="email-num">EMAIL 10</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Queue Positioning</span>
+        <h2>Every day without one is a day further back in a queue that does not stop building.</h2>
+        <p class="desc">Scarcity and position — reinforces the queue mechanic with real-time framing: right now, while you read this, other consumers are submitting. FCA processes by position. In a scheme covering millions of complaints, queue position matters significantly. Account opens in 3 minutes. Waiting has a cost — measured in queue position, not just time.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-10" scrolling="no" title="Email 10 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 11                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-11">
+    <div class="email-label">
+      <span class="email-num">EMAIL 11</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Old Agreements Shock</span>
+        <h2>You did not lose the right to claim when you closed the account.</h2>
+        <p class="desc">Historical scope — demolishes the assumption that only current, active products are claimable. Closed accounts. Paid-off loans. Store cards from 2012. Right to claim follows the conduct, not the account's current status. 3MC checks across the consumer's full financial history. If something is there, the platform finds it. If not, you know for certain.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-11" scrolling="no" title="Email 11 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 12                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-12">
+    <div class="email-label">
+      <span class="email-num">EMAIL 12</span>
+      <div class="email-label-text">
+        <span class="theme-tag">47 Product Expansion</span>
+        <h2>The actual number is 47. Most people only came here thinking about one.</h2>
+        <p class="desc">Breadth shock — most consumers think of one category (PCP or PPI). 3MC covers 47. Callout box lists them: credit cards, personal loans, mortgages, PCP, HP, pensions, investments, life insurance, energy, telecoms, HMRC, personal injury, store cards, overdraft fees, add-on insurance. Mis-selling happened across a whole industry, across decades. One account, all categories, free to check.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-12" scrolling="no" title="Email 12 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 13                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-13">
+    <div class="email-label">
+      <span class="email-num">EMAIL 13</span>
+      <div class="email-label-text">
+        <span class="theme-tag">FOS Power</span>
+        <h2>That button is not a request. It is a mechanism with real authority behind it.</h2>
+        <p class="desc">Escalation leverage — providers regularly ignore complaints or miss the 8-week window. Most consumers accept it because the next step feels complicated. Inside a 3MC account, a single click triggers a direct FOS referral. No forms. No phone calls. No chasing. The FOS is a regulator, not a suggestion. Providers are legally required to comply with its decisions. The power is inside the account.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-13" scrolling="no" title="Email 13 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 14                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-14">
+    <div class="email-label">
+      <span class="email-num">EMAIL 14</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Claim Connect Control</span>
+        <h2>Solicitors compete for your case. First time that has ever been true in this industry.</h2>
+        <p class="desc">Power inversion — traditional model: go to the solicitor, accept their terms, sign their contract, pay their percentage, no leverage. Claim Connect inverts it: you check first, see your ESP and EPR, then your confirmed case goes to auction. Regulated solicitors compete. You compare bids, credentials, fee structures. You choose who proceeds, or choose no one. No referral fee. No commission. You hold the leverage — for the first time in this industry.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-14" scrolling="no" title="Email 14 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 15                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-15">
+    <div class="email-label">
+      <span class="email-num">EMAIL 15</span>
+      <div class="email-label-text">
+        <span class="theme-tag">£17 Billion Scale</span>
+        <h2>£17 billion. Sitting in unresolved consumer claims. Your share is in there.</h2>
+        <p class="desc">Macro scale — features the £17bn FCA figure prominently in a large blue callout. Not a projection, a measurement. Real money owed to real consumers on real products. Mis-sold policies, overcharged accounts, rejected complaints, claims never submitted. Your share exists or it does not. You will not know until you check. Platform fee: £10.99. Flat. One time. The window is open. The queue is building.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-15" scrolling="no" title="Email 15 Preview"></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  EMAIL 16                                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="email-section" id="email-16">
+    <div class="email-label">
+      <span class="email-num">EMAIL 16</span>
+      <div class="email-label-text">
+        <span class="theme-tag">Hard Close — Deadline Framing</span>
+        <h2>The deadline is real. The queue is real. Your potential claim is real.</h2>
+        <p class="desc">Final push — opens with "This is the last email in this sequence." Hard close on 31 May 2026. Checklist of everything the £10.99 account includes: 47 categories, ESP, EPR, 100% payout retention, one-click FOS escalation, Claim Connect, Digital Doorway. Closes with the three-part statement. Account opens in 3 minutes. After that, you know exactly what you are owed. Before you agree to anything.</p>
+      </div>
+    </div>
+    <div class="preview-divider"></div>
+    <div class="email-frame-wrap">
+      <iframe id="frame-16" scrolling="no" title="Email 16 Preview"></iframe>
+    </div>
+  </section>
+
+
+  <script>
+    // V2 email templates — psychological escalation sequence
+    // All 16 templates stored here and loaded into iframes via srcdoc.
+
+    const emails = {
+
+      '01': `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Before you sign anything. Read this first.</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;">
+    <tr><td align="center" style="padding:30px 15px;">
+      <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+        <tr>
+          <td style="background-color:#0d1b2a;padding:28px 36px;">
+            <p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;letter-spacing:0.5px;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p>
+            <p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:36px 36px 28px 36px;">
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Every claims company ad asks the same thing of you. Before anything else. Before you have seen a single figure. Before you know what you are owed.</p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>They ask you to sign.</strong></p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">That signature locks you in. 30 to 50 percent of your payout. Gone. Before you have seen what you might be owed. Before you have agreed to anything with full information. Before they have earned a single thing from you.</p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Ask yourself why the signature comes first. The answer is not flattering.</p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3 Minute Claim is built on the opposite principle. You check your claim for free. The platform shows you the full outline, your estimated success percentage, and your estimated payout value. Then, and only then, you decide whether to proceed.</p>
+            <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>No signature required. No contract. No obligation.</strong> If you do not like what you see, you walk away. You have lost nothing. Because you committed to nothing.</p>
+            <table cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background-color:#0066cc;border-radius:4px;">
+                  <a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check your claim. Before you sign anything. &rarr;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;">
+            <p style="margin:0 0 5px 0;color:#888888;font-size:11px;line-height:1.6;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p>
+            <p style="margin:0 0 5px 0;color:#888888;font-size:11px;line-height:1.6;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p>
+            <p style="margin:0;color:#888888;font-size:11px;line-height:1.6;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p>
+          </td>
+        </tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>`,
+
+      '02': `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>They kept £900 of your money. On one claim.</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;">
+    <tr><td align="center" style="padding:30px 15px;">
+      <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+        <tr>
+          <td style="background-color:#0d1b2a;padding:28px 36px;">
+            <p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p>
+            <p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:36px 36px 28px 36px;">
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">You have a financial claim worth £2,500.</p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">A claims company takes 36 percent. Before they have proven a single thing. Before the payout has arrived. Before you have seen what they actually did.</p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>That is £900. Gone. Not to you. To them.</strong></p>
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;">
+              <tr>
+                <td width="48%" style="background-color:#fff3f3;border:1px solid #ffcccc;border-radius:4px;padding:16px;text-align:center;">
+                  <p style="margin:0 0 6px 0;color:#cc0000;font-size:12px;font-weight:bold;text-transform:uppercase;">Claims Company</p>
+                  <p style="margin:0 0 4px 0;color:#1a1a1a;font-size:22px;font-weight:bold;">£1,600</p>
+                  <p style="margin:0;color:#888888;font-size:12px;">you receive</p>
+                </td>
+                <td width="4%"></td>
+                <td width="48%" style="background-color:#f0f9f0;border:1px solid #99dd99;border-radius:4px;padding:16px;text-align:center;">
+                  <p style="margin:0 0 6px 0;color:#006600;font-size:12px;font-weight:bold;text-transform:uppercase;">With 3MC</p>
+                  <p style="margin:0 0 4px 0;color:#1a1a1a;font-size:22px;font-weight:bold;">£2,489</p>
+                  <p style="margin:0;color:#888888;font-size:12px;">you keep</p>
+                </td>
+              </tr>
+            </table>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Same claim. Same outcome. Same payout from the lender. A difference of <strong>£889</strong> that went to a firm instead of to you.</p>
+            <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3MC charges £10.99. Flat. One time. Across every claim you ever make. You keep 100 percent of every payout.</p>
+            <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The £10.99 is not a deposit. It is not a percentage. It is the entire cost of checking, submitting, and escalating every claim you make across 47 financial product categories. <strong>Every penny of your payout stays with you.</strong></p>
+            <table cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background-color:#0066cc;border-radius:4px;">
+                  <a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">See how much you could keep. &rarr;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;">
+            <p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p>
+            <p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p>
+            <p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p>
+          </td>
+        </tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>`,
+
+      '03': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>The whole industry runs on one thing. Your ignorance.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Claims companies do not want you to know the value of your claim before you sign.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">If you knew what you were owed before committing, you might reconsider handing over 40 percent of it. So the information comes last. The signature comes first.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>That is not an accident. It is a business model.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The process is designed around your not knowing. You see an ad. You hand over your details. You speak to a representative trained to move you to a signature as quickly as possible. Weeks later, sometimes months, you see an estimated figure. By then you are already locked into their fee.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3 Minute Claim inverts that model entirely.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">You see the outline. You see the estimated payout. You see your success percentage. <strong>Before you pay anything. Before you agree to anything.</strong> The whole industry runs on your not knowing what you are owed. We show you.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">See what they have been hiding. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '04': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>You came here thinking you had one claim.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Most people who check 3 Minute Claim arrive thinking the same thing. PCP, usually. Or a credit card. One product. One complaint. One check.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Then they see the others.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The mortgage from 2011. The store card from 2008. The personal loan that felt expensive at the time but you never questioned. The add-on insurance policy nobody explained properly. The pension that was switched without a clear reason.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Mis-selling and overcharging do not happen once. They happen across a lifetime of financial products. To most consumers. Repeatedly. Because the industry has always assumed consumers will not check.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3 Minute Claim checks 47 categories from one account. Not just the one you came for. <strong>All of them. At the same time. Before you pay anything.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check all your claims now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '05': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>No call. No rep. No waiting. No contract.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Here is the standard claims process. Step by step.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">You see an ad. You enter your details. A representative calls you. You have a conversation designed to move you to a signature. You sign an electronic contract. You wait. Weeks pass. You chase. More weeks pass. You see an estimated figure. By then, 40 percent is already committed. You had no leverage at any stage.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>The 3MC process.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">You open an account. In 3 minutes. The platform validates your claims in real time. You see your results. You see your estimated success percentage. You see your estimated payout range. You decide.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>No call. No rep. No waiting. No contract.</strong> No commitment until you choose. Your data is used to check your claims. Nothing else.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Get your results in 3 minutes. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '06': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>What is your claim success percentage? Most people who check are surprised.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">No claims company will show you this number before you sign.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Inside your 3MC account, the platform generates your Estimated Success Percentage. It is calculated in real time, based on your product history, the known complaint grounds for each category, and the established regulatory precedent for similar cases.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>It is the first honest number most people have ever seen about their claim.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Not an estimate given by a firm with a financial interest in you proceeding. Not a vague promise from a representative on a commission. A platform-generated figure, based on data, shown to you before you commit to anything.</p>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;background-color:#f0f5ff;border-left:4px solid #0066cc;border-radius:0 4px 4px 0;">
+        <tr><td style="padding:16px 20px;">
+          <p style="margin:0;color:#0066cc;font-size:15px;font-weight:bold;line-height:1.6;">Your Estimated Success Percentage is waiting.</p>
+          <p style="margin:6px 0 0 0;color:#333333;font-size:14px;line-height:1.6;">It takes 3 minutes to see it. It costs nothing to check. Most people who see it are surprised by how high it is.</p>
+        </td></tr>
+      </table>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">What is yours? You will not know until you check. And checking is free.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">See your success percentage now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '07': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Before you pay anything. You see a number. That number is yours.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">When you run your first check on the 3MC platform, you see something no claims company will show you before you sign.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>A number. Your Estimated Payout Range.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Generated in real time. Based on known redress figures for similar products, established FCA compensation data, and the specific complaint grounds that apply to your case.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">It is not a guarantee. It is an AI-generated estimate. But it is the most accurate picture of your potential payout that exists before a formal submission is made.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">And you see it <strong>before you pay anything. Before you agree to anything.</strong></p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Most people who see their Estimated Payout Range proceed. Some do not. Both outcomes are the right outcome. Because both are decisions made with information. Not without it. That is what this platform was built to deliver.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">See your estimated payout now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '08': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>The Supreme Court has already ruled. Here is what it means for you.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">On 1 August 2025, the UK Supreme Court confirmed what had been building for years.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Where a car finance broker received a hidden commission from a lender without the consumer's knowledge or proper consent, that arrangement was in many cases unlawful. Not technically questionable. Not open to interpretation. <strong>Unlawful.</strong></p>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;background-color:#fffbf0;border:1px solid #f0d080;border-radius:4px;">
+        <tr><td style="padding:16px 20px;">
+          <p style="margin:0 0 8px 0;color:#1a1a1a;font-size:14px;line-height:1.7;"><strong>FCA total redress estimate:</strong> £8.2 billion</p>
+          <p style="margin:0 0 8px 0;color:#1a1a1a;font-size:14px;line-height:1.7;"><strong>Average payout per agreement:</strong> approximately £700</p>
+          <p style="margin:0;color:#1a1a1a;font-size:14px;line-height:1.7;"><strong>FCA complaint pause lifts:</strong> 31 May 2026</p>
+        </td></tr>
+      </table>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">This is not speculation. This is not a rumour circulating in financial media. The highest court in the UK has ruled. The FCA has published its figures. The queue is open.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3MC lets you check your PCP agreements now. See your full claim outline and estimated payout before you pay anything. Submit without signing a percentage away. <strong>The law is on your side. The platform is ready.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check your PCP agreements now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '09': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>31 May 2026. After that date, the queue moves. Where are you in it?</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The Financial Conduct Authority has set a date. It does not move.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>31 May 2026.</strong> That is when the FCA's complaint pause on car finance claims lifts and the consumer redress scheme begins to process submissions.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Compensation is not distributed by claim size. It is not distributed by complexity. It is processed by order of submission. The consumer who submits on 1 June 2025 is ahead of the one who submits on 1 June 2026. That gap does not close.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The FCA's 2026 scheme covers more than car finance. The total value of unresolved consumer financial claims is estimated at <strong>£17 billion per year</strong> across credit, insurance, energy, pensions, and more.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3MC lets you check and submit now. Free to check. 3 minutes to start. The deadline is real. <strong>Your position in the queue depends entirely on when you act.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check and submit before 31 May 2026. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '10': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>The queue is real. Every day you wait, you fall further back.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Right now, while you are reading this, other consumers are checking their claims and submitting.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">That matters. Because the FCA processes compensation in order. Not by amount. Not by merit. By position.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>If you are number 10,000 in the queue, you are ahead of number 10,001.</strong> In a scheme handling millions of complaints across multiple product categories, that position matters. Significantly.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3MC lets you open an account, check your claims, and submit the same day. You do not need a solicitor. You do not need a case manager. You do not need to wait for a callback.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">You need an account. You get one in 3 minutes. <strong>Every day without one is a day further back in a queue that does not stop building.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Join the queue today. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '11': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>That old loan from 2009. It might still be worth money.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The claim you assume you cannot make is often the one worth making.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Closed accounts. Paid-off loans. Car finance agreements that ended years ago. Store cards you have not thought about since 2012. A personal loan that felt expensive at the time but you paid it off and moved on.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>You did not lose the right to claim when you closed the account.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Overcharging and mis-selling do not expire the moment the balance is paid. In many cases, the right to claim follows the product. Not its current status. Not whether you still hold it. Whether the conduct that gave rise to a complaint occurred.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3 Minute Claim checks across your financial history. The accounts you have. The accounts you had. The ones you forgot about. <strong>If something is there, the platform finds it. If nothing is there, it tells you. Either way, you know for certain.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check your old accounts now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '12': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>47 categories. Most people only know about one.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">When most people hear about consumer financial claims, they think of one thing. PCP. Or PPI. One product. One type of complaint.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>The actual number is 47.</strong></p>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;background-color:#f0f5ff;border-left:4px solid #0066cc;border-radius:0 4px 4px 0;">
+        <tr><td style="padding:16px 20px;">
+          <p style="margin:0;color:#333333;font-size:14px;line-height:1.9;">Credit cards &amp; personal loans &nbsp;&bull;&nbsp; Mortgages &nbsp;&bull;&nbsp; PCP &amp; HP car finance &nbsp;&bull;&nbsp; Pensions &amp; investments &nbsp;&bull;&nbsp; Life &amp; health insurance &nbsp;&bull;&nbsp; Car &amp; home insurance &nbsp;&bull;&nbsp; Energy &amp; telecoms overcharging &nbsp;&bull;&nbsp; HMRC tax complaints &nbsp;&bull;&nbsp; Personal injury &nbsp;&bull;&nbsp; Store cards &nbsp;&bull;&nbsp; Overdraft fees &nbsp;&bull;&nbsp; Add-on insurance</p>
+        </td></tr>
+      </table>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Your claims do not stop at the one you arrived looking for. Mis-selling and overcharging happened across an industry. Across decades. Across products most consumers never thought to question.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3 Minute Claim checks all 47 categories from one account. You see what you have. You see what you are owed. <strong>Before you pay anything. Before you commit to anything.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check all 47 categories now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '13': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>They ignored your complaint. One button changes everything.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Providers ignore complaints. This happens regularly. They miss the 8-week response window. They issue rejections with no proper explanation. They rely on consumers not knowing what to do next.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Most consumers accept it. Not because they agree. Because the next step feels complicated.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>It is not complicated. It is one button.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Inside your 3MC account, if a provider fails to respond within 8 weeks or formally rejects your complaint without proper grounds, a single click triggers a direct referral to the Financial Ombudsman Service. No forms to fill. No phone calls to make. No chasing required.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The FOS is not a suggestion. It is a regulator. Providers are <strong>legally required</strong> to comply with its decisions. That button is not a request. It is a mechanism with real authority behind it. And it is inside your account, one click away.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Check your complaint rights now. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '14': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Solicitors compete for your case. Not the other way around.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">In the traditional claims model, you go to the solicitor. You accept their terms. You sign their contract. You pay their percentage. You have no leverage. You had no choice at any point in the process.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>Claim Connect inverts that entirely.</strong></p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">You check your claim first. You see your Estimated Success Percentage and your Estimated Payout Range. Then, if you want professional representation rather than DIY, your confirmed case goes to auction.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Regulated solicitors compete for your business. You review bids. You compare credentials. You compare fee structures. You choose who to proceed with. Or you choose no one. The decision is yours at every stage.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">No referral fee changes hands. No firm pays 3MC for access to you. No commission influences who appears on the list. <strong>The only person with leverage in this process is you. It is the first time that has ever been true in this industry.</strong></p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">See your Claim Connect options. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '15': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>£17 billion in unresolved consumer claims. Your share is in there.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">The FCA's figure is not a projection. It is a measurement.</p>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0;background-color:#f0f5ff;border-radius:4px;text-align:center;">
+        <tr><td style="padding:24px;">
+          <p style="margin:0 0 6px 0;color:#0066cc;font-size:36px;font-weight:bold;">£17 billion</p>
+          <p style="margin:0;color:#555555;font-size:14px;">in unresolved UK consumer financial claims. Every year. (FCA, 2026 redress scheme)</p>
+        </td></tr>
+      </table>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">That figure is not theoretical. It represents real money owed to real consumers on real financial products. Mis-sold policies. Overcharged accounts. Rejected complaints that should have succeeded. Claims never submitted because consumers did not have the tools to act.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>Your share of that £17 billion exists or it does not. You will not know until you check.</strong></p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">3MC checks 47 product categories. It validates in real time. It shows you what it finds before you pay a single pound. Platform fee: <strong>£10.99. Flat. One time.</strong> No percentages. No contracts. No commitment until you choose. The window is open. The queue is building.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Find your share of the £17 billion. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`,
+
+      '16': `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>This is the last email. The date does not change.</title></head>
+<body style="margin:0;padding:0;background-color:#f2f4f6;font-family:Arial,Helvetica,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f6;"><tr><td align="center" style="padding:30px 15px;">
+  <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;overflow:hidden;">
+    <tr><td style="background-color:#0d1b2a;padding:28px 36px;"><p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">OCC AI &nbsp;|&nbsp; 3 Minute Claim</p><p style="margin:6px 0 0 0;color:#6b9fca;font-size:12px;letter-spacing:1px;text-transform:uppercase;">View First. Decide After. No Obligation.</p></td></tr>
+    <tr><td style="padding:36px 36px 28px 36px;">
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">This is the last email in this sequence.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>31 May 2026.</strong> The FCA complaint pause lifts. The consumer redress scheme begins processing. The queue closes to priority position for anyone who has not yet submitted.</p>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">Here is what your <strong>£10.99 account</strong> gives you. One time. Flat fee. No percentage. Ever.</p>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 20px 0;">
+        <tr><td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; AI account covering <strong>47 financial product categories</strong></td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; Your <strong>Estimated Success Percentage</strong> before you pay anything</td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; Your <strong>Estimated Payout Range</strong> before you commit to anything</td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; Direct submission to providers. You keep <strong>100 percent</strong> of every payout</td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; One-click <strong>FOS escalation</strong> if a provider ignores or rejects your complaint</td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; <strong>Claim Connect</strong> — solicitors compete for your case. You choose.</td></tr>
+        <tr><td style="padding:10px 0;color:#1a1a1a;font-size:15px;line-height:1.6;">&#10003; &nbsp; <strong>Digital Doorway</strong> for high-value or complex cases above £12,000</td></tr>
+      </table>
+      <p style="margin:0 0 18px 0;color:#1a1a1a;font-size:16px;line-height:1.7;">No percentage fees. No contracts. No commitment until you choose to proceed.</p>
+      <p style="margin:0 0 28px 0;color:#1a1a1a;font-size:16px;line-height:1.7;"><strong>The deadline is real. The queue is real. Your potential claim is real.</strong> Your account takes 3 minutes to open. After that, you know exactly what you are owed. Before you agree to anything.</p>
+      <table cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#0066cc;border-radius:4px;"><a href="https://www.3minuteclaim.com" target="_blank" style="display:inline-block;padding:14px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Open your account. Before the deadline. &rarr;</a></td></tr></table>
+    </td></tr>
+    <tr><td style="background-color:#f8f9fa;border-top:1px solid #e8ecef;padding:20px 36px;"><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">OCC AI | 3 Minute Claim | <a href="https://www.3minuteclaim.com" style="color:#0066cc;">www.3minuteclaim.com</a></p><p style="margin:0 0 5px 0;color:#888888;font-size:11px;">3MC is a Fintech DIY software platform. We are not a claims company or solicitor firm.</p><p style="margin:0;color:#888888;font-size:11px;"><a href="#" style="color:#0066cc;">Unsubscribe</a> &nbsp;|&nbsp; Sent in compliance with PECR and UK GDPR.</p></td></tr>
+  </table>
+  </td></tr></table>
+</body></html>`
+
+    };
+
+    // Load each email into its iframe via srcdoc and auto-size the height.
+    Object.keys(emails).forEach(function(num) {
+      var frame = document.getElementById('frame-' + num);
+      if (!frame) return;
+      frame.srcdoc = emails[num];
+      frame.onload = function() {
+        try {
+          var h = this.contentDocument.documentElement.scrollHeight;
+          this.style.height = (h + 2) + 'px';
+        } catch(e) {}
+      };
+    });
+  </script>
+
+</body>
+</html>
